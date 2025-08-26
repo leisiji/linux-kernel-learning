@@ -1,0 +1,11 @@
+*.o
+*.tmp
+*.skel.h
+bpf_test
+*.ko
+*.mod
+*.mod.c
+modules.order
+Module.symvers
+a.out
+*.cmd
